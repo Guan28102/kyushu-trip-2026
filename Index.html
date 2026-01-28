@@ -1,0 +1,1261 @@
+<html lang="zh-TW" __gchrome_remoteframetoken="29da2730432b9a48035ed3d23321de33"><head><meta property="og:title" content="2026 九州 10 天旅遊規劃 Kuse AI -  Kuse AI"><meta property="og:description" content="2026 九州 10 天旅遊規劃 Kuse AI"><meta property="og:url" content="https://www.kuse.ai/pages/2026-%E4%B9%9D%E5%B7%9E-10-%E5%A4%A9%E6%97%85%E9%81%8A%E8%A6%8F%E5%8A%83-Kuse-AI/E2qW2fmMHntQffsk6bSbE2"><meta property="og:type" content="article"><meta property="og:site_name" content="Kuse AI"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="2026 九州 10 天旅遊規劃 Kuse AI -  Kuse AI"><meta name="twitter:description" content="2026 九州 10 天旅遊規劃 Kuse AI"><meta name="twitter:site" content="@kuseHQ"><meta property="og:title" content="2026 九州 10 天旅遊規劃 -  Kuse AI"><meta property="og:description" content="2026 九州 10 天旅遊規劃"><meta property="og:url" content="https://www.kuse.ai/pages/2026-%E4%B9%9D%E5%B7%9E-10-%E5%A4%A9%E6%97%85%E9%81%8A%E8%A6%8F%E5%8A%83/5M8PBWafEsAT2CsmMX7YXy"><meta property="og:type" content="article"><meta property="og:site_name" content="Kuse AI"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="2026 九州 10 天旅遊規劃 -  Kuse AI"><meta name="twitter:description" content="2026 九州 10 天旅遊規劃"><meta name="twitter:site" content="@kuseHQ"><link rel="canonical" href="https://www.kuse.ai/pages/2026-%E4%B9%9D%E5%B7%9E-10-%E5%A4%A9%E6%97%85%E9%81%8A%E8%A6%8F%E5%8A%83-Kuse-AI/E2qW2fmMHntQffsk6bSbE2">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 九州 10 天旅遊規劃 Kuse AI -  Kuse AI</title>
+    <meta name="description" content="2026 九州 10 天旅遊規劃 Kuse AI">
+    <meta name="keywords" content="九州旅遊,日本旅遊,鹿兒島,熊本,福岡,櫻島,阿蘇火山">
+    <meta property="og:title" content="2026 九州 10 天旅遊規劃">
+    <meta property="og:description" content="詳細的九州 10 天旅遊行程規劃，包含鹿兒島、熊本、福岡等地景點與住宿資訊">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;family=Noto+Sans+TC:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #667eea;
+            --secondary-color: #764ba2;
+            --accent-color: #f093fb;
+            --text-dark: #2d3748;
+            --text-light: #718096;
+            --bg-light: #f7fafc;
+            --border-color: rgba(0,0,0,0.1);
+            --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: 'Noto Sans TC', 'Poppins', sans-serif;
+            color: var(--text-dark);
+            background: var(--bg-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+
+        .page-loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loader-content {
+            text-align: center;
+            color: white;
+        }
+
+        .loader-spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid rgba(255,255,255,0.3);
+            border-top-color: white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .loader-text {
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .container {
+            display: flex;
+            height: calc(100vh - 140px);
+            max-width: 100%;
+            margin: 0 auto;
+            background: white;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .map-panel {
+            width: 50%;
+            position: sticky;
+            top: 0;
+            height: calc(100vh - 140px);
+            order: 1;
+        }
+
+        .itinerary-panel {
+            width: 50%;
+            overflow-y: auto;
+            padding: 30px;
+            background: white;
+            border-left: 1px solid var(--border-color);
+            order: 2;
+        }
+
+        #map {
+            width: 100%;
+            height: 100%;
+        }
+
+        .day-section {
+            margin-bottom: 40px;
+            padding: 25px;
+            background: linear-gradient(to bottom right, #f7fafc, #edf2f7);
+            border-radius: 12px;
+            border-left: 5px solid var(--primary-color);
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .day-section:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .day-section.active {
+            border-left-color: var(--accent-color);
+            background: linear-gradient(to bottom right, #fff5f7, #fed7e2);
+        }
+
+        .day-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .day-number {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-right: 15px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .day-title {
+            flex: 1;
+        }
+
+        .day-title h2 {
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+        }
+
+        .day-date {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--primary-color), var(--accent-color));
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 20px;
+            padding-left: 25px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -22px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: white;
+            border: 3px solid var(--primary-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .timeline-item.highlight::before {
+            background: var(--accent-color);
+            border-color: var(--accent-color);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .time {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .activity {
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .hotel-info {
+            background: linear-gradient(135deg, #fef5e7, #fdebd0);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border-left: 4px solid #f39c12;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .hotel-info h3 {
+            color: #d68910;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .hotel-info p {
+            color: var(--text-dark);
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .hotel-info a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 16px;
+            background: linear-gradient(135deg, #f39c12, #e67e22);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .hotel-info a:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .leaflet-popup-content {
+            font-family: 'Noto Sans TC', sans-serif;
+            max-width: 280px;
+        }
+
+        .leaflet-popup-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .leaflet-popup-content p {
+            color: var(--text-dark);
+            line-height: 1.6;
+            font-size: 0.9rem;
+        }
+
+        #backToTop {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: var(--shadow-lg);
+            display: none;
+            z-index: 1000;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        #backToTop:hover {
+            transform: translateY(-3px);
+        }
+
+        #backToTop.show {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (max-width: 1024px) {
+            .container {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .itinerary-panel,
+            .map-panel {
+                width: 100%;
+            }
+
+            .map-panel {
+                position: relative;
+                height: 400px;
+                order: -1;
+            }
+
+            .itinerary-panel {
+                border-right: none;
+                border-top: 1px solid var(--border-color);
+            }
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            header p {
+                font-size: 0.95rem;
+            }
+
+            .day-section {
+                padding: 20px;
+            }
+
+            .day-title h2 {
+                font-size: 1.2rem;
+            }
+
+            .timeline {
+                padding-left: 20px;
+            }
+
+            #backToTop {
+                width: 45px;
+                height: 45px;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+
+        .error-message {
+            background: #fee;
+            border-left: 4px solid #f44;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 6px;
+            color: #c33;
+        }
+    </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 九州 10 天旅遊規劃 -  Kuse AI","description":"2026 九州 10 天旅遊規劃","url":"https://www.kuse.ai/pages/2026-%E4%B9%9D%E5%B7%9E-10-%E5%A4%A9%E6%97%85%E9%81%8A%E8%A6%8F%E5%8A%83/5M8PBWafEsAT2CsmMX7YXy","author":{"@type":"Organization","name":"Kuse AI"},"publisher":{"@type":"Organization","name":"Kuse AI","url":"https://www.kuse.ai"},"inLanguage":"en","alternateName":"2026 九州 10 天旅遊規劃"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 九州 10 天旅遊規劃 Kuse AI -  Kuse AI","description":"2026 九州 10 天旅遊規劃 Kuse AI","url":"https://www.kuse.ai/pages/2026-%E4%B9%9D%E5%B7%9E-10-%E5%A4%A9%E6%97%85%E9%81%8A%E8%A6%8F%E5%8A%83-Kuse-AI/E2qW2fmMHntQffsk6bSbE2","author":{"@type":"Organization","name":"Kuse AI"},"publisher":{"@type":"Organization","name":"Kuse AI","url":"https://www.kuse.ai"},"inLanguage":"en","alternateName":"2026 九州 10 天旅遊規劃 Kuse AI"}</script></head>
+<body>
+    <div class="page-loader hidden">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-text">載入中...</div>
+        </div>
+    </div>
+
+    <header>
+        <h1>🗾 2026 九州 10 天旅遊規劃</h1>
+        <p>探索日本九州的自然美景與文化魅力</p>
+    </header>
+
+    <div class="container">
+        <div class="itinerary-panel" id="itineraryPanel">
+            <div class="day-section" data-day="1">
+                <div class="day-header">
+                    <div class="day-number">1</div>
+                    <div class="day-title">
+                        <h2>抵達鹿兒島 → 櫻島火山</h2>
+                        <div class="day-date">1/31 週六</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="time">08:25</div>
+                        <div class="activity">航班：CI118 桃園 → 鹿兒島機場 11:20</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">12:05</div>
+                        <div class="activity">搭乘機場巴士前往鹿兒島中央站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">12:43</div>
+                        <div class="activity">抵達鹿兒島中央站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">12:50</div>
+                        <div class="activity">午餐：黑豚料理 壽庵 西口店（黑豬涮涮鍋定食，約 ¥2,500）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">14:30</div>
+                        <div class="activity">回到車站大廳辦理票券</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">15:00</div>
+                        <div class="activity">飯店 Check-in</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">15:30</div>
+                        <div class="activity">搭路面電車（系統 2）往水族館口站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">16:00</div>
+                        <div class="activity">搭乘櫻島渡輪</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">16:30</div>
+                        <div class="activity">搭乘櫻島周遊巴士（Island View）- 湯之平展望所</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">17:45</div>
+                        <div class="activity">搭渡輪返回鹿兒島市區</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">19:00</div>
+                        <div class="activity">搭乘週六限定夜景循環巴士（City View Night View Course）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">19:20</div>
+                        <div class="activity">城山展望台欣賞「東洋拿坡里」百萬夜景</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">19:56</div>
+                        <div class="activity">晚餐：金斗雲 RISING 中央站前店（鹿兒島拉麵，約 ¥1,000）</div>
+                    </div>
+                </div>
+                <div class="hotel-info">
+                    <h3>🏨 住宿：Grand Base 鹿兒島中央（3 晚）</h3>
+                    <p>鹿兒島中央站步行 5 分鐘。現代公寓式飯店，房間寬敞配備完整廚房、洗衣機。頂樓觀景露台可眺望櫻島火山。便利商店、超市、餐廳林立，生活機能極佳</p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Base+鹿兒島中央" target="_blank" rel="noopener noreferrer">📍 Google 地圖導航</a>
+                </div>
+            </div>
+
+            <div class="day-section" data-day="2">
+                <div class="day-header">
+                    <div class="day-number">2</div>
+                    <div class="day-title">
+                        <h2>指宿之旅</h2>
+                        <div class="day-date">2/1 週日</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item highlight">
+                        <div class="time">09:56</div>
+                        <div class="activity">搭乘「指宿之玉手箱 1 號」特色列車</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">10:47</div>
+                        <div class="activity">抵達指宿站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">11:10</div>
+                        <div class="activity">搭巴士前往長崎鼻</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">11:51</div>
+                        <div class="activity">長崎鼻：龍宮神社、遠眺薩摩富士開聞岳</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">13:00</div>
+                        <div class="activity">搭計程車前往西大山站（日本最南端 JR 站、黃色郵筒）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">13:47</div>
+                        <div class="activity">西大山站搭 JR 前往穎娃大川站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">14:26</div>
+                        <div class="activity">抵達穎娃大川站，步行前往釜蓋神社挑戰頂鍋蓋</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">16:20</div>
+                        <div class="activity">穎娃大川站搭車返回鹿兒島</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">18:42</div>
+                        <div class="activity">抵達鹿兒島中央站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">19:30</div>
+                        <div class="activity">晚餐：南州館（熊襲鍋黑豬涮涮鍋，松套餐約 ¥9,900）</div>
+                    </div>
+                </div>
+                <div class="hotel-info">
+                    <h3>🏨 住宿：Grand Base 鹿兒島中央</h3>
+                    <p>鹿兒島中央站步行 5 分鐘。現代公寓式飯店，房間寬敞配備完整廚房、洗衣機。頂樓觀景露台可眺望櫻島火山。便利商店、超市、餐廳林立，生活機能極佳</p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Base+鹿兒島中央" target="_blank" rel="noopener noreferrer">📍 Google 地圖導航</a>
+                </div>
+            </div>
+
+            <div class="day-section active" data-day="3">
+                <div class="day-header">
+                    <div class="day-number">3</div>
+                    <div class="day-title">
+                        <h2>霧島動態探索</h2>
+                        <div class="day-date">2/2 週一</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item highlight">
+                        <div class="time">08:49</div>
+                        <div class="activity">搭乘「JR 特急霧島 6 號」</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">09:38</div>
+                        <div class="activity">抵達霧島神宮站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">09:51</div>
+                        <div class="activity">霧島神宮站搭巴士前往霧島神宮</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">10:04</div>
+                        <div class="activity">霧島神宮參拜、探索神社境內</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">11:09</div>
+                        <div class="activity">轉搭巴士前往神話之里公園</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">11:13</div>
+                        <div class="activity">神話之里公園：體驗超長滑道</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">12:00</div>
+                        <div class="activity">公園內午餐或便當</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">13:13</div>
+                        <div class="activity">轉搭巴士前往丸尾溫泉區</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">13:24</div>
+                        <div class="activity">丸尾溫泉街散步、足湯體驗</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">14:50</div>
+                        <div class="activity">搭巴士返回霧島神宮站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">15:38</div>
+                        <div class="activity">搭乘「JR 特急霧島 11 號」返回鹿兒島</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">16:26</div>
+                        <div class="activity">抵達鹿兒島中央站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">16:45</div>
+                        <div class="activity">搭路面電車前往天文館通</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">17:00</div>
+                        <div class="activity">天文館通逛街購物</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">18:30</div>
+                        <div class="activity">甜點：天文館むじゃき本店（白熊冰，經典款 ¥990）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">19:00</div>
+                        <div class="activity">晚餐：鳥專一保居酒屋（創業 60 年老店，約 ¥3,500）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">20:30</div>
+                        <div class="activity">返回 Grand Base 飯店休息</div>
+                    </div>
+                </div>
+                <div class="hotel-info">
+                    <h3>🏨 住宿：Grand Base 鹿兒島中央</h3>
+                    <p>鹿兒島中央站步行 5 分鐘。現代公寓式飯店，房間寬敞配備完整廚房、洗衣機。頂樓觀景露台可眺望櫻島火山。便利商店、超市、餐廳林立，生活機能極佳</p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Base+鹿兒島中央" target="_blank" rel="noopener noreferrer">📍 Google 地圖導航</a>
+                </div>
+            </div>
+
+            <div class="day-section" data-day="4">
+                <div class="day-header">
+                    <div class="day-number">4</div>
+                    <div class="day-title">
+                        <h2>仙巖園 → 熊本</h2>
+                        <div class="day-date">2/3 週二</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="time">08:30</div>
+                        <div class="activity">退房 Grand Base，辦理「JR はやっ！便」行李配送至熊本</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">09:42</div>
+                        <div class="activity">搭乘日豊本線至仙巖園</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">09:47</div>
+                        <div class="activity">抵達仙巖園前站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">09:50</div>
+                        <div class="activity">參觀仙巖園日式庭園（門票 ¥1,600）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">11:30</div>
+                        <div class="activity">午餐：櫻華亭（黑毛和牛涮涮鍋御膳，約 ¥3,500-5,000）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">13:09</div>
+                        <div class="activity">搭日豊本線返回鹿兒島中央站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">13:16</div>
+                        <div class="activity">抵達鹿兒島中央站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">13:45</div>
+                        <div class="activity">搭乘新幹線前往熊本（約 50 分鐘）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">14:41</div>
+                        <div class="activity">抵達熊本，入住 OMO5 熊本</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">16:00</div>
+                        <div class="activity">熊本城周邊散步、上下通商店街</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">18:30</div>
+                        <div class="activity">晚餐：熊本桂花拉麵（熊本豚骨拉麵名店）</div>
+                    </div>
+                </div>
+                <div class="hotel-info">
+                    <h3>🏨 住宿：OMO5 熊本（2 晚）</h3>
+                    <p>星野集團旗下都會型飯店，位於熊本市中心通町筋電停旁。設計時尚充滿活力，大廳提供免費咖啡與在地旅遊資訊。步行 5 分鐘達上下通商店街與熊本城，地理位置絕佳</p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=OMO5+熊本" target="_blank" rel="noopener noreferrer">📍 Google 地圖導航</a>
+                </div>
+            </div>
+
+            <div class="day-section" data-day="5">
+                <div class="day-header">
+                    <div class="day-number">5</div>
+                    <div class="day-title">
+                        <h2>阿蘇深度遊</h2>
+                        <div class="day-date">2/4 週三</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="time">09:51</div>
+                        <div class="activity">從 OMO5 門口「通町筋」搭直達巴士 ASO Caldera LINE</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">11:39</div>
+                        <div class="activity">抵達阿蘇山上（火山口）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">12:00</div>
+                        <div class="activity">阿蘇火山口觀景（視開放狀況）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">13:00</div>
+                        <div class="activity">午餐：阿蘇赤牛丼</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">14:00</div>
+                        <div class="activity">草千里散步（廣闊草原與火山湖景觀）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">14:30</div>
+                        <div class="activity">從草千里搭巴士前往 JR 阿蘇站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">14:58</div>
+                        <div class="activity">抵達 JR 阿蘇站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">15:56</div>
+                        <div class="activity">搭乘「特急 ASO BOY！4 号」返回熊本</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">17:08</div>
+                        <div class="activity">抵達熊本站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">17:30</div>
+                        <div class="activity">晚餐：勝烈亭 AMU PLAZA 店（熊本車站 7F，米其林必比登推薦，約 ¥2,500-3,500）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">19:00</div>
+                        <div class="activity">返回 OMO5 飯店（從熊本站步行約 8 分鐘）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">19:30</div>
+                        <div class="activity">上下通商店街散步（從飯店步行約 5 分鐘）</div>
+                    </div>
+                </div>
+                <div class="hotel-info">
+                    <h3>🏨 住宿：OMO5 熊本</h3>
+                    <p>星野集團旗下都會型飯店，位於熊本市中心通町筋電停旁。設計時尚充滿活力，大廳提供免費咖啡與在地旅遊資訊。步行 5 分鐘達上下通商店街與熊本城，地理位置絕佳</p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=OMO5+熊本" target="_blank" rel="noopener noreferrer">📍 Google 地圖導航</a>
+                </div>
+            </div>
+
+            <div class="day-section" data-day="6">
+                <div class="day-header">
+                    <div class="day-number">6</div>
+                    <div class="day-title">
+                        <h2>Greenland → 博多</h2>
+                        <div class="day-date">2/5 週四</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="time">08:00</div>
+                        <div class="activity">退房，辦理「JR はやっ！便」行李配送至博多</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">08:45</div>
+                        <div class="activity">搭乘「鹿兒島本線區間快速」</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">09:36</div>
+                        <div class="activity">抵達大牧田站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">09:45</div>
+                        <div class="activity">從大牧田站搭巴士前往 Greenland</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">10:05</div>
+                        <div class="activity">抵達 Greenland 樂園（門票 ¥5,500 + 自由通行券 ¥4,000）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">10:30</div>
+                        <div class="activity">開始遊玩各類遊樂設施</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">12:30</div>
+                        <div class="activity">園內午餐</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">15:21</div>
+                        <div class="activity">從 Greenland 搭巴士返回大牧田站</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">16:14</div>
+                        <div class="activity">大牧田站搭乘「鹿兒島本線」於筑後船小屋轉新幹線至博多</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">17:09</div>
+                        <div class="activity">抵達博多</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">18:00</div>
+                        <div class="activity">入住 Dream Inn Hakata</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">19:30</div>
+                        <div class="activity">晚餐：博多屋台 或 一蘭拉麵</div>
+                    </div>
+                </div>
+                <div class="hotel-info">
+                    <h3>🏨 住宿：Dream Inn Hakata（4 晚）</h3>
+                    <p>博多站筑紫口步行 10 分鐘。日式簡約公寓式飯店，配備完整廚房與洗衣機。鄰近博多運河城、天神商圈。周邊便利商店與餐廳林立，生活機能完善適合長住</p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Dream+Inn+Hakata" target="_blank" rel="noopener noreferrer">📍 Google 地圖導航</a>
+                </div>
+            </div>
+
+            <div class="day-section" data-day="7">
+                <div class="day-header">
+                    <div class="day-number">7</div>
+                    <div class="day-title">
+                        <h2>小倉/門司港動漫之旅</h2>
+                        <div class="day-date">2/6 週五</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="time">09:00</div>
+                        <div class="activity">博多站搭乘特急音速號（Sonic）前往小倉（約 40-50 分鐘）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">09:50</div>
+                        <div class="activity">抵達小倉站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">10:00</div>
+                        <div class="activity">小倉城參觀（門票 ¥350）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">11:30</div>
+                        <div class="activity">旦過市場散策（北九州廚房、在地小吃）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">12:30</div>
+                        <div class="activity">午餐：小倉鐵鍋餃子（北九州名物，約 ¥800-1,200）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">13:30</div>
+                        <div class="activity">魚町銀天街購物（商店街、動漫周邊）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">14:30</div>
+                        <div class="activity">小倉站搭 JR 鹿兒島本線前往門司港（約 15 分鐘）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">14:50</div>
+                        <div class="activity">抵達門司港站（復古車站建築、懷舊風情）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">15:00</div>
+                        <div class="activity">門司港懷舊區散步（舊門司三井俱樂部、舊大阪商船、藍翼吊橋）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">16:00</div>
+                        <div class="activity">九州鐵道紀念館（門票 ¥300）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">17:30</div>
+                        <div class="activity">門司港懷舊展望室（俯瞰關門海峽夕陽，門票 ¥300）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">18:30</div>
+                        <div class="activity">晚餐：門司港燒咖哩（門司港名物，約 ¥1,000-1,500）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">19:30</div>
+                        <div class="activity">門司港站搭 JR 返回小倉，轉特急音速號返回博多</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">20:45</div>
+                        <div class="activity">抵達博多，返回飯店休息</div>
+                    </div>
+                </div>
+                <div class="hotel-info">
+                    <h3>🏨 住宿：Dream Inn Hakata</h3>
+                    <p>博多站筑紫口步行 10 分鐘。日式簡約公寓式飯店，配備完整廚房與洗衣機。鄰近博多運河城、天神商圈。周邊便利商店與餐廳林立，生活機能完善適合長住</p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Dream+Inn+Hakata" target="_blank" rel="noopener noreferrer">📍 Google 地圖導航</a>
+                </div>
+            </div>
+
+            <div class="day-section" data-day="8">
+                <div class="day-header">
+                    <div class="day-number">8</div>
+                    <div class="day-title">
+                        <h2>由布院懷舊一日遊</h2>
+                        <div class="day-date">2/7 週六</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item highlight">
+                        <div class="time">09:17</div>
+                        <div class="activity">搭乘「由布院之森 1」</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">11:31</div>
+                        <div class="activity">抵達由布院</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">11:45</div>
+                        <div class="activity">湯之坪街道散步</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">13:00</div>
+                        <div class="activity">午餐：由布院地雞料理</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">14:30</div>
+                        <div class="activity">金鱗湖（湖光山色）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">17:17</div>
+                        <div class="activity">搭乘「由布院之森 6」返回博多</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">19:28</div>
+                        <div class="activity">抵達博多</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">20:00</div>
+                        <div class="activity">晚餐：水炊き長野</div>
+                    </div>
+                </div>
+                <div class="hotel-info">
+                    <h3>🏨 住宿：Dream Inn Hakata</h3>
+                    <p>博多站筑紫口步行 10 分鐘。日式簡約公寓式飯店，配備完整廚房與洗衣機。鄰近博多運河城、天神商圈。周邊便利商店與餐廳林立，生活機能完善適合長住</p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Dream+Inn+Hakata" target="_blank" rel="noopener noreferrer">📍 Google 地圖導航</a>
+                </div>
+            </div>
+
+            <div class="day-section" data-day="9">
+                <div class="day-header">
+                    <div class="day-number">9</div>
+                    <div class="day-title">
+                        <h2>福岡海洋世界海之中道之旅</h2>
+                        <div class="day-date">2/8 週日</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="time">09:00</div>
+                        <div class="activity">博多站搭乘 JR 鹿兒島本線前往香椎站（約 10 分鐘）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">09:10</div>
+                        <div class="activity">抵達香椎站，轉乘 JR 香椎線（往西戶崎方向）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">09:40</div>
+                        <div class="activity">抵達海之中道站，步行 5 分鐘至水族館</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">10:00</div>
+                        <div class="activity">入園：海洋世界海之中道（門票 ¥2,500，冬季 10:00 開館）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">10:30</div>
+                        <div class="activity">全景大水槽：觀賞鯨鯊、鯊魚、魔鬼魚，自由參觀館內展區</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">11:15</div>
+                        <div class="activity">前往ショープール卡位（提前 15 分鐘佔好座位）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">11:30</div>
+                        <div class="activity">海豚與海獅表演秀（ショープール，約 30 分鐘，以博多灣大海為背景）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">12:00</div>
+                        <div class="activity">館內午餐：海景餐廳（約 ¥1,000-1,500）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">12:30</div>
+                        <div class="activity">海獺餵食秀（2 樓ラッコプール，約 10 分鐘）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">12:45</div>
+                        <div class="activity">企鵝遊行（かいじゅうアイランド，約 10 分鐘）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">13:00</div>
+                        <div class="activity">潛水員餵食秀（外洋大水槽，約 10 分鐘）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">13:30</div>
+                        <div class="activity">自由參觀其他展區（海月空感、九州之海等）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">14:00</div>
+                        <div class="activity">離開水族館，搭 JR 返回博多</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">14:50</div>
+                        <div class="activity">抵達博多站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">15:00</div>
+                        <div class="activity">博多市區購物補貨（博多運河城、博多阪急）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">17:00</div>
+                        <div class="activity">前往天神地下街（搭地鐵約 5 分鐘）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">17:30</div>
+                        <div class="activity">天神地下街購物（藥妝、伴手禮）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">19:00</div>
+                        <div class="activity">晚餐：博多一風堂拉麵（博多豚骨拉麵，約 ¥900-1,200）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">20:30</div>
+                        <div class="activity">返回飯店休息</div>
+                    </div>
+                </div>
+                <div class="hotel-info">
+                    <h3>🏨 住宿：Dream Inn Hakata</h3>
+                    <p>博多站筑紫口步行 10 分鐘。日式簡約公寓式飯店，配備完整廚房與洗衣機。鄰近博多運河城、天神商圈。周邊便利商店與餐廳林立，生活機能完善適合長住</p>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Dream+Inn+Hakata" target="_blank" rel="noopener noreferrer">📍 Google 地圖導航</a>
+                </div>
+            </div>
+
+            <div class="day-section" data-day="10">
+                <div class="day-header">
+                    <div class="day-number">10</div>
+                    <div class="day-title">
+                        <h2>太宰府一日遊 → 返程</h2>
+                        <div class="day-date">2/9 週一</div>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="time">09:30</div>
+                        <div class="activity">飯店退房，博多站寄放行李</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">10:00</div>
+                        <div class="activity">搭西鐵電車前往太宰府（約 30 分鐘）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">10:30</div>
+                        <div class="activity">抵達西鐵太宰府站</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">10:40</div>
+                        <div class="activity">太宰府天滿宮參道散步（星巴克概念店、表參道商店街）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">11:00</div>
+                        <div class="activity">太宰府天滿宮參拜（學問之神、神牛撫摸、御守採購）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">12:00</div>
+                        <div class="activity">品嚐梅枝餅（太宰府名物，現烤熱呼呼，約 ¥150/個）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">12:30</div>
+                        <div class="activity">午餐：太宰府烏龍麵 或 太宰府餐廳（約 ¥1,000-1,500）</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">13:30</div>
+                        <div class="activity">九州國立博物館（可選，門票 ¥700）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">15:00</div>
+                        <div class="activity">返回博多（搭西鐵約 30 分鐘）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">15:30</div>
+                        <div class="activity">抵達博多站，取行李</div>
+                    </div>
+                    <div class="timeline-item highlight">
+                        <div class="time">15:30</div>
+                        <div class="activity">博多站最後購物（博多明太子、拉麵、伴手禮）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">17:00</div>
+                        <div class="activity">前往福岡機場</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">20:35</div>
+                        <div class="activity">福岡機場起飛（CI117）</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">22:20</div>
+                        <div class="activity">抵達台北桃園 🎉</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="map-panel">
+            <div id="map" class="leaflet-container leaflet-touch leaflet-retina leaflet-safari leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" tabindex="0" style="position: relative;"><div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);"><div class="leaflet-pane leaflet-tile-pane"><div class="leaflet-layer " style="z-index: 1; opacity: 1;"><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 15; transform: translate3d(322px, 94px, 0px) scale(0.125);"></div><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 18; transform: translate3d(0px, 0px, 0px) scale(1);"><img alt="" src="https://a.tile.openstreetmap.org/10/883/416.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(31px, 0px, 0px); opacity: 1;"><img alt="" src="https://c.tile.openstreetmap.org/10/883/415.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(31px, -256px, 0px); opacity: 1;"><img alt="" src="https://c.tile.openstreetmap.org/10/882/416.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-225px, 0px, 0px); opacity: 1;"><img alt="" src="https://b.tile.openstreetmap.org/10/884/416.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(287px, 0px, 0px); opacity: 1;"><img alt="" src="https://b.tile.openstreetmap.org/10/883/417.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(31px, 256px, 0px); opacity: 1;"><img alt="" src="https://b.tile.openstreetmap.org/10/882/415.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-225px, -256px, 0px); opacity: 1;"><img alt="" src="https://a.tile.openstreetmap.org/10/884/415.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(287px, -256px, 0px); opacity: 1;"><img alt="" src="https://a.tile.openstreetmap.org/10/882/417.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-225px, 256px, 0px); opacity: 1;"><img alt="" src="https://c.tile.openstreetmap.org/10/884/417.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(287px, 256px, 0px); opacity: 1;"></div></div></div><div class="leaflet-pane leaflet-overlay-pane"></div><div class="leaflet-pane leaflet-shadow-pane"><img src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png" class="leaflet-marker-shadow leaflet-zoom-animated" alt="" style="margin-left: -12px; margin-top: -41px; width: 41px; height: 41px; transform: translate3d(361px, 121px, 0px);"><img src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png" class="leaflet-marker-shadow leaflet-zoom-animated" alt="" style="margin-left: -12px; margin-top: -41px; width: 41px; height: 41px; transform: translate3d(355px, 100px, 0px);"><img src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png" class="leaflet-marker-shadow leaflet-zoom-animated" alt="" style="margin-left: -12px; margin-top: -41px; width: 41px; height: 41px; transform: translate3d(347px, 92px, 0px);"><img src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png" class="leaflet-marker-shadow leaflet-zoom-animated" alt="" style="margin-left: -12px; margin-top: -41px; width: 41px; height: 41px; transform: translate3d(123px, 307px, 0px);"></div><div class="leaflet-pane leaflet-marker-pane"><img src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" alt="Marker" tabindex="0" role="button" style="margin-left: -12px; margin-top: -41px; width: 25px; height: 41px; transform: translate3d(361px, 121px, 0px); z-index: 121;"><img src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" alt="Marker" tabindex="0" role="button" style="margin-left: -12px; margin-top: -41px; width: 25px; height: 41px; transform: translate3d(355px, 100px, 0px); z-index: 100;"><img src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" alt="Marker" tabindex="0" role="button" style="margin-left: -12px; margin-top: -41px; width: 25px; height: 41px; transform: translate3d(347px, 92px, 0px); z-index: 92;"><img src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" alt="Marker" tabindex="0" role="button" style="margin-left: -12px; margin-top: -41px; width: 25px; height: 41px; transform: translate3d(123px, 307px, 0px); z-index: 307;"></div><div class="leaflet-pane leaflet-tooltip-pane"></div><div class="leaflet-pane leaflet-popup-pane"><div class="leaflet-popup  leaflet-zoom-animated" style="opacity: 1; transform: translate3d(362px, 87px, 0px); bottom: -7px; left: -163px;"><div class="leaflet-popup-content-wrapper"><div class="leaflet-popup-content" style="width: 281px;"><h3>霧島神宮</h3><p>南九州最大神宮，供奉天孫降臨的瓊瓊杵尊，擁有1500年歷史。朱紅色社殿採獨特「霧島造」樣式，境內樹齡800年神木巨杉氣勢磅礴</p></div></div><div class="leaflet-popup-tip-container"><div class="leaflet-popup-tip"></div></div><a class="leaflet-popup-close-button" role="button" aria-label="Close popup" href="#close"><span aria-hidden="true">×</span></a></div></div><div class="leaflet-proxy leaflet-zoom-animated" style="transform: translate3d(226259.399111px, 106695.646282px, 0px) scale(512);"></div></div><div class="leaflet-control-container"><div class="leaflet-top leaflet-left"><div class="leaflet-control-zoom leaflet-bar leaflet-control"><a class="leaflet-control-zoom-in" href="#" title="Zoom in" role="button" aria-label="Zoom in" aria-disabled="false"><span aria-hidden="true">+</span></a><a class="leaflet-control-zoom-out" href="#" title="Zoom out" role="button" aria-label="Zoom out" aria-disabled="false"><span aria-hidden="true">−</span></a></div></div><div class="leaflet-top leaflet-right"></div><div class="leaflet-bottom leaflet-left"></div><div class="leaflet-bottom leaflet-right"><div class="leaflet-control-attribution leaflet-control"><a href="https://leafletjs.com" title="A JavaScript library for interactive maps"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8" class="leaflet-attribution-flag"><path fill="#4C7BE1" d="M0 0h12v4H0z"></path><path fill="#FFD500" d="M0 4h12v3H0z"></path><path fill="#E0BC00" d="M0 7h12v1H0z"></path></svg> Leaflet</a> <span aria-hidden="true">|</span> © OpenStreetMap contributors</div></div></div></div>
+        </div>
+    </div>
+
+    <button id="backToTop" title="回到頂部">↑</button>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer=""></script>
+    <script defer="">
+        const attractionsData = {
+            1: [
+                { name: `鹿兒島中央站`, lat: 31.5850, lng: 130.5408, desc: `鹿兒島最大交通樞紐，新幹線與在來線交會處，站內商店街齊全` },
+                { name: `櫻島`, lat: 31.5934, lng: 130.6064, desc: `鹿兒島象徵性活火山，海拔1117公尺，至今仍持續噴發。湯之平展望所可360度環視錦江灣` },
+                { name: `城山展望台`, lat: 31.5971, lng: 130.5483, desc: `海拔107公尺展望台，360度俯瞰鹿兒島市區、錦江灣與櫻島火山。被譽為「東洋拿坡里」的夜景美不勝收` }
+            ],
+            2: [
+                { name: `指宿站`, lat: 31.2513, lng: 130.6337, desc: `指宿溫泉小鎮門戶車站。指宿玉手箱號觀光列車黑白雙色設計，車廂內海洋元素裝飾` },
+                { name: `長崎鼻`, lat: 31.1835, lng: 130.6020, desc: `薩摩半島最南端岬角，可遠眺開聞岳（薩摩富士）與屋久島。龍宮神社是祈求良緣的知名神社` },
+                { name: `西大山站`, lat: 31.1978, lng: 130.4725, desc: `JR日本最南端車站，木造無人小站。站旁黃色「幸福郵筒」與開聞岳構成明信片般美景` },
+                { name: `釜蓋神社`, lat: 31.2483, lng: 130.4367, desc: `以獨特「頂鍋蓋祈願」聞名，參拜者需頂著鍋蓋從鳥居走到拜殿祈求勝負運。許多運動選手前來祈求勝利` }
+            ],
+            3: [
+                { name: `霧島神宮`, lat: 31.8110, lng: 130.8833, desc: `南九州最大神宮，供奉天孫降臨的瓊瓊杵尊，擁有1500年歷史。朱紅色社殿採獨特「霧島造」樣式，境內樹齡800年神木巨杉氣勢磅礴` },
+                { name: `神話之里公園`, lat: 31.8350, lng: 130.8750, desc: `以日本神話為主題的公園，最大特色是全長390公尺超長滑道，從山頂滑行可俯瞰霧島連山、錦江灣、櫻島360度全景` },
+                { name: `丸尾溫泉`, lat: 31.8450, lng: 130.8633, desc: `霧島溫泉鄉中心地帶，以高23公尺溫泉瀑布聞名。硫磺泉質對皮膚與神經痛具療效，設有免費足湯` },
+                { name: `天文館通`, lat: 31.5933, lng: 130.5567, desc: `鹿兒島最繁華商店街。必嚐白熊冰、両棒餅、薩摩炸魚餅。伴手禮有薩摩燒酒、黑糖點心、安納芋甜點` }
+            ],
+            4: [
+                { name: `仙巖園`, lat: 31.6167, lng: 130.5783, desc: `薩摩藩主島津家別邸，1658年建造。運用「借景」手法將錦江灣與櫻島納入庭園景觀，2015年列入世界文化遺產` },
+                { name: `熊本城`, lat: 32.8061, lng: 130.7063, desc: `日本三大名城之一，1607年加藤清正建造。黑色天守閣雄偉壯觀，「武者返」倒斜石牆是獨特防禦建築傑作` }
+            ],
+            5: [
+                { name: `阿蘇火山口`, lat: 32.8845, lng: 131.1043, desc: `世界最大級破火山口，直徑25公里、周長128公里。中岳火山口直徑600公尺、深130公尺，翠綠色火口湖與白色硫磺煙霧持續噴發` },
+                { name: `草千里`, lat: 32.8833, lng: 131.0833, desc: `阿蘇烏帽子岳北麓火山口盆地，面積約78公頃。可騎馬漫步草原，春夏綠草如茵，秋季芒草搖曳，冬季白雪覆蓋` }
+            ],
+            6: [
+                { name: `Greenland樂園`, lat: 33.0100, lng: 130.5550, desc: `九州最大遊樂園，擁有80多項遊樂設施。NIO懸吊式雲霄飛車時速100公里，大観覧車高105公尺可俯瞰有明海` }
+            ],
+            7: [
+                { name: `小倉城`, lat: 33.8843, lng: 130.8733, desc: `1602年細川忠興建造，天守閣採罕見「唐造」樣式，第四、五層比下層更寬呈倒梯形。城內展示宮本武藏與佐佐木小次郎決鬥歷史` },
+                { name: `旦過市場`, lat: 33.8817, lng: 130.8783, desc: `有「北九州廚房」之稱，擁有100年歷史、120家店鋪。最大特色是「大学丼」DIY海鮮丼體驗，自由選購配料製作專屬海鮮丼` },
+                { name: `門司港站`, lat: 33.9417, lng: 130.9600, desc: `1914年建造的九州最古老車站，新文藝復興風格木造建築。國家重要文化財，夜晚點燈後建築輪廓優雅浪漫` }
+            ],
+            8: [
+                { name: `由布院站`, lat: 33.2645, lng: 131.3678, desc: `由布院溫泉小鎮門戶。由布院之森觀光列車深綠色外觀，木質裝潢溫馨，大片玻璃窗可欣賞由布岳美景。駅前設有免費足湯` },
+                { name: `金鱗湖`, lat: 33.2683, lng: 131.3717, desc: `由布院最具代表性景點，湖水在陽光照射下閃耀如金色魚鱗。湖底同時有溫泉與清水湧出，清晨夢幻霧氣瀰漫湖面` }
+            ],
+            9: [
+                { name: `海之中道水族館`, lat: 33.6667, lng: 130.3833, desc: `九州最大水族館，擁有350種30,000隻海洋生物。玄界灘水槽展示鯨鯊與魟魚，海豚秀以博多灣大海為背景精彩絕倫` },
+                { name: `博多運河城`, lat: 33.5900, lng: 130.4083, desc: `福岡最大複合式購物娛樂中心，人工運河與波浪狀建築獨特。250家店鋪，拉麵競技場集結8家名店，噴泉表演夜晚絢麗奪目` }
+            ],
+            10: [
+                { name: `太宰府天滿宮`, lat: 33.5217, lng: 130.5333, desc: `供奉學問之神菅原道真，日本三大天滿宮之一，919年建造擁有1100年歷史。境內6000株梅樹1-3月盛開美不勝收` },
+                { name: `九州國立博物館`, lat: 33.5233, lng: 130.5383, desc: `日本第四座國立博物館，2005年開館。流線型曲面建築如山脈海浪般優美。展示從舊石器至江戶時代文物，日本與亞洲文化交流歷史` },
+                { name: `福岡機場`, lat: 33.5859, lng: 130.4511, desc: `日本距離市中心最近的機場之一，從博多站搭地鐵僅需5分鐘。免稅店販售福岡特產：明太子、博多通りもん、八女茶` }
+            ]
+        };
+
+        let map;
+        let currentMarkers = [];
+        let currentDay = 1;
+
+        window.addEventListener(`load`, () => {
+            setTimeout(() => {
+                document.querySelector(`.page-loader`).classList.add(`hidden`);
+                initializeMap();
+                setupScrollSync();
+                setupBackToTop();
+            }, 500);
+        });
+
+        function initializeMap() {
+            try {
+                map = L.map(`map`).setView([32.5, 130.8], 8);
+
+                L.tileLayer(`https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png`, {
+                    attribution: `© OpenStreetMap contributors`,
+                    maxZoom: 18
+                }).addTo(map);
+
+                updateMapMarkers(1);
+            } catch (error) {
+                console.error(`地圖初始化失敗:`, error);
+                document.getElementById(`map`).innerHTML = `<div class="error-message">地圖載入失敗，請重新整理頁面</div>`;
+            }
+        }
+
+        function updateMapMarkers(day) {
+            currentMarkers.forEach(marker => map.removeLayer(marker));
+            currentMarkers = [];
+
+            const attractions = attractionsData[day];
+            if (!attractions) return;
+
+            const bounds = [];
+
+            attractions.forEach((attraction, index) => {
+                const marker = L.marker([attraction.lat, attraction.lng])
+                    .bindPopup(`<h3>${attraction.name}</h3><p>${attraction.desc}</p>`)
+                    .addTo(map);
+
+                currentMarkers.push(marker);
+                bounds.push([attraction.lat, attraction.lng]);
+
+                if (index === 0) {
+                    marker.openPopup();
+                }
+            });
+
+            if (bounds.length > 0) {
+                map.fitBounds(bounds, { padding: [50, 50] });
+            }
+        }
+
+        function setupScrollSync() {
+            const itineraryPanel = document.getElementById(`itineraryPanel`);
+            const daySections = document.querySelectorAll(`.day-section`);
+
+            const observerOptions = {
+                root: itineraryPanel,
+                rootMargin: `-20% 0px -70% 0px`,
+                threshold: 0
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        daySections.forEach(section => section.classList.remove(`active`));
+                        entry.target.classList.add(`active`);
+
+                        const day = parseInt(entry.target.dataset.day);
+                        if (day !== currentDay) {
+                            currentDay = day;
+                            updateMapMarkers(day);
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            daySections.forEach(section => observer.observe(section));
+        }
+
+        function setupBackToTop() {
+            const backToTopBtn = document.getElementById(`backToTop`);
+            const itineraryPanel = document.getElementById(`itineraryPanel`);
+
+            itineraryPanel.addEventListener(`scroll`, () => {
+                if (itineraryPanel.scrollTop > 300) {
+                    backToTopBtn.classList.add(`show`);
+                } else {
+                    backToTopBtn.classList.remove(`show`);
+                }
+            });
+
+            backToTopBtn.addEventListener(`click`, () => {
+                itineraryPanel.scrollTo({
+                    top: 0,
+                    behavior: `smooth`
+                });
+            });
+        }
+    </script>
+
+</body></html>
